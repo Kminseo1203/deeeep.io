@@ -15,16 +15,23 @@ h2{font-size:17px;margin:1px 0 2px} li p{margin:0;font-size:15px;color:var(--sub
 .b:hover{background:#1b64da}
 footer{margin-top:16px;font-size:13px;color:var(--sub);text-align:center}
 .c{width:100%;margin-top:8px;padding:15px;border:0;border-radius:16px;background:var(--fill);color:var(--ink);font:inherit;font-weight:bold}
+details{background:var(--fill);border-radius:16px;margin-bottom:12px;padding:0 20px}
+summary{padding:18px 0;font-weight:bold;cursor:pointer}
+details li{display:list-item;margin:0 0 12px;font-size:15px}
+details li::before{content:none}
+details ol{list-style:decimal;padding-left:20px;margin:0 0 20px}
+.b{cursor:pointer;margin:0 0 32px}
 </style>
 <main>
 <h1>가까이 있는 친구와<br>바로 이야기해요</h1>
 <p class="s">Deeeep.io 근접 음성 채팅</p>
-<ol>
-<li><div><h2>북마크바를 켜요</h2><p>Ctrl+Shift+B를 누르세요.</p></div></li>
-<li><div><h2>파란 버튼을 끌어다 놓아요</h2><p>누르지 말고 북마크바로 옮기세요.</p></div></li>
-<li><div><h2>게임 시작 전에 북마크를 눌러요</h2><p>방을 만들거나 친구의 코드로 참가하세요.</p></div></li>
-</ol>
-<a class="b" href="javascript:(()=&gt;{const s=document.createElement(&#x27;script&#x27;);s.src=&#x27;https://kminseo1203.github.io/deeeep.io/v.js&#x27;;document.head.append(s)})()">근접 음성</a>
-<button class="c" data-u="javascript:(()=&gt;{const s=document.createElement(&#x27;script&#x27;);s.src=&#x27;https://kminseo1203.github.io/deeeep.io/v.js&#x27;;document.head.append(s)})()" onclick="navigator.clipboard.writeText(this.dataset.u).then(()=>this.textContent='복사했어요',()=>this.textContent='복사하지 못했어요')">휴대폰용 코드 복사</button>
+<p>아래에서 내 기기를 골라 확장 프로그램을 준비한 다음, 설치 버튼을 누르세요.</p>
+<details><summary>PC (Chrome, Edge)</summary><ol><li>Chrome 웹 스토어나 Edge 추가 기능에서 <b>Tampermonkey</b>를 설치해요.</li><li>확장 프로그램 관리 화면에서 Tampermonkey의 <b>세부정보</b>를 열고 <b>사용자 스크립트 허용</b>을 켜요. 이 항목이 없으면 <b>개발자 모드</b>를 켜세요.</li><li>이 페이지로 돌아와 새로고침한 뒤 아래 <b>설치하기</b>를 눌러요.</li><li>Tampermonkey 화면에서 <b>설치</b>를 눌러요.</li></ol></details>
+<details><summary>안드로이드 (Firefox)</summary><ol><li>Play 스토어에서 <b>Firefox</b>를 설치해요.</li><li>Firefox의 <b>⋮ 메뉴 → 확장 기능</b>에서 <b>Tampermonkey</b>를 추가해요.</li><li>Firefox로 이 페이지를 열고 <b>설치하기</b>를 눌러요.</li><li>Tampermonkey 화면에서 <b>설치</b>를 눌러요.</li></ol></details>
+<details><summary>아이폰 (Safari)</summary><ol><li>App Store에서 <b>Userscripts</b>를 설치하고 한 번 열어요. 폴더를 선택하라고 하면 원하는 폴더를 고르세요.</li><li><b>설정 → 앱 → Safari → 확장 프로그램 → Userscripts</b>를 켜고 웹사이트 권한을 <b>허용</b>으로 바꿔요. iOS 17 이하는 <b>설정 → Safari</b>에서 찾아요.</li><li>Safari로 이 페이지를 열고 <b>설치하기</b>를 눌러요. 코드가 글자로 보이면 정상이에요.</li><li>주소창 옆 확장 프로그램 메뉴에서 <b>Userscripts</b>를 누르고 설치 안내를 따라요.</li></ol></details>
+<a class="b" href="deeeep-voice.user.js">설치하기</a>
+<h2>설치한 다음에는</h2>
+<p>브라우저로 Deeeep.io를 새로 열면 "근접 음성" 창이 자동으로 떠요. 닉네임을 쓰고 방을 만들거나 친구의 코드로 참가한 뒤, 마이크를 허용하세요.</p>
+<p class="s">창이 안 뜨면 확장 프로그램과 스크립트가 켜져 있는지 확인하고 새로고침하세요.</p>
 <footer>같은 방 사람에게 IP 주소가 보일 수 있어요.</footer>
 </main></html>
